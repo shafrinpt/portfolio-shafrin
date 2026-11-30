@@ -16,8 +16,8 @@ export const profileData: ProfileData = {
   ],
   availability: 'Open to Software Engineering Opportunities.',
   location: 'Kerala, India',
-  photoUrl: '/images/profile/profile-placeholder.svg',
-  photoAlt: 'Fathima Shafrin PT — Associate Software Engineer profile portrait placeholder',
+  photoUrl: '/images/profile/fathima-shafrin.webp',
+  photoAlt: 'Fathima Shafrin PT — Associate Software Engineer and Full-Stack Developer',
   resumeUrl: '/resume/Fathima-Shafrin-PT-Resume.pdf',
   resumeFilename: 'Fathima-Shafrin-PT-Resume.pdf',
   socials: {

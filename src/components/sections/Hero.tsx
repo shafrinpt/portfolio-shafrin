@@ -179,13 +179,13 @@ export function Hero() {
           className="lg:col-span-5"
         >
           <div className="surface-card relative overflow-hidden p-4 sm:p-5">
-            <div className="overflow-hidden rounded-2xl border border-slate-200/80 bg-canvas-dark dark:border-slate-800">
+            <div className="overflow-hidden rounded-2xl border border-slate-200/80 bg-slate-100 dark:border-slate-800 dark:bg-slate-900">
               <img
                 src={profileData.photoUrl}
                 alt={profileData.photoAlt}
-                width={600}
-                height={680}
-                className="aspect-[6/6.2] w-full object-cover"
+                width={690}
+                height={900}
+                className="aspect-[6/6.5] w-full object-cover object-top"
               />
             </div>
 
