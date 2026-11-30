@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fathima Shafrin PT | Full-Stack Developer &amp; Software Engineer</title>
+    <meta
+      name="description"
+      content="Full-Stack Software Engineer specializing in React.js, Node.js, web and mobile applications, REST APIs, payment integrations and real-world software solutions."
+    />
+    <meta
+      name="keywords"
+      content="Fathima Shafrin PT, Full-Stack Developer, React Developer, Software Engineer, Web Application Developer, Node.js, TypeScript, Flutter, Kerala"
+    />
+    <meta name="author" content="Fathima Shafrin PT" />
+    <meta name="theme-color" content="#060A14" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:title"
+      content="Fathima Shafrin PT | Full-Stack Developer &amp; Software Engineer"
+    />
+    <meta
+      property="og:description"
+      content="Full-Stack Software Engineer specializing in React.js, Node.js, web and mobile applications, REST APIs, payment integrations and real-world software solutions."
+    />
+    <meta property="og:image" content="/images/og-preview.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="Fathima Shafrin PT | Full-Stack Developer &amp; Software Engineer"
+    />
+    <meta
+      name="twitter:description"
+      content="Full-Stack Software Engineer specializing in React.js, Node.js, web and mobile applications, REST APIs, payment integrations and real-world software solutions."
+    />
+    <meta name="twitter:image" content="/images/og-preview.png" />
+
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Prevent theme flash on initial load -->
+    <script>
+      (function () {
+        try {
+          var stored = localStorage.getItem('fs-portfolio-theme');
+          var theme =
+            stored === 'light' || stored === 'dark'
+              ? stored
+              : window.matchMedia('(prefers-color-scheme: light)').matches
+                ? 'light'
+                : 'dark';
+          var root = document.documentElement;
+          root.classList.remove('light', 'dark');
+          root.classList.add(theme);
+        } catch (e) {}
+      })();
+    </script>
+
+    <!-- Structured Data: Person -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Fathima Shafrin PT",
+        "jobTitle": "Associate Software Engineer | Full-Stack Developer",
+        "description": "Full-Stack Software Developer building scalable web applications, responsive user interfaces, secure backend systems, and integrated digital experiences.",
+        "email": "mailto:fathimaptsh@gmail.com",
+        "address": {
+          "@type": "PostalAddress",
+          "addressRegion": "Kerala",
+          "addressCountry": "IN"
+        },
+        "sameAs": [
+          "https://www.linkedin.com/in/fathima-shafrin-pt-744b3523b/",
+          "https://github.com/shafrinpt"
+        ],
+        "knowsAbout": [
+          "React.js",
+          "Next.js",
+          "Vue.js",
+          "TypeScript",
+          "Node.js",
+          "Express.js",
+          "Laravel",
+          "Flutter",
+          "MongoDB",
+          "MySQL",
+          "REST APIs",
+          "Payment Gateway Integration"
+        ]
+      }
+    </script>
+  </head>
+  <body class="bg-canvas-light text-slate-900 antialiased dark:bg-canvas-dark dark:text-slate-100">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

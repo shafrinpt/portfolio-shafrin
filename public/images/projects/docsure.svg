@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 570" fill="none">
+  <rect width="1000" height="570" fill="#070C18" />
+  <rect x="44" y="40" width="912" height="490" rx="20" fill="#0F172A" stroke="#1E293B" stroke-width="1.5" />
+  <text x="88" y="102" fill="#22D3EE" font-family="Inter, sans-serif" font-size="12" font-weight="700">HEALTHCARE APPOINTMENT PORTAL</text>
+  <text x="88" y="140" fill="#F8FAFC" font-family="Space Grotesk, Inter, sans-serif" font-size="28" font-weight="700">Docsure — Doctor Appointment Website</text>
+  <rect x="88" y="168" width="824" height="56" rx="14" fill="#0B1120" stroke="#334155" />
+  <text x="114" y="201" fill="#94A3B8" font-family="Inter, sans-serif" font-size="14">Search by specialization, location, or available consultation slots...</text>
+  <rect x="752" y="178" width="144" height="36" rx="10" fill="#06B6D4" />
+  <text x="824" y="201" text-anchor="middle" fill="#060A14" font-family="Inter, sans-serif" font-size="13" font-weight="700">Find Doctors</text>
+
+  <rect x="88" y="254" width="260" height="230" rx="16" fill="#131F3A" stroke="#1E293B" />
+  <text x="114" y="294" fill="#F8FAFC" font-family="Inter, sans-serif" font-size="16" font-weight="700">User Registration</text>
+  <text x="114" y="326" fill="#94A3B8" font-family="Inter, sans-serif" font-size="13">Patient onboarding &amp;</text>
+  <text x="114" y="348" fill="#94A3B8" font-family="Inter, sans-serif" font-size="13">profile management</text>
+  <rect x="114" y="422" width="128" height="32" rx="8" fill="#1E293B" />
+  <text x="178" y="443" text-anchor="middle" fill="#67E8F9" font-family="Inter, sans-serif" font-size="12" font-weight="600">Patient Profile</text>
+
+  <rect x="370" y="254" width="260" height="230" rx="16" fill="#131F3A" stroke="#1E293B" />
+  <text x="396" y="294" fill="#F8FAFC" font-family="Inter, sans-serif" font-size="16" font-weight="700">Doctor Filtering</text>
+  <text x="396" y="326" fill="#94A3B8" font-family="Inter, sans-serif" font-size="13">Specialty search &amp;</text>
+  <text x="396" y="348" fill="#94A3B8" font-family="Inter, sans-serif" font-size="13">responsive listings</text>
+  <rect x="396" y="422" width="136" height="32" rx="8" fill="#1E293B" />
+  <text x="464" y="443" text-anchor="middle" fill="#C4B5FD" font-family="Inter, sans-serif" font-size="12" font-weight="600">Filter Specialties</text>
+
+  <rect x="652" y="254" width="260" height="230" rx="16" fill="#131F3A" stroke="#1E293B" />
+  <text x="678" y="294" fill="#F8FAFC" font-family="Inter, sans-serif" font-size="16" font-weight="700">Slot Booking</text>
+  <text x="678" y="326" fill="#94A3B8" font-family="Inter, sans-serif" font-size="13">Streamlined consultation</text>
+  <text x="678" y="348" fill="#94A3B8" font-family="Inter, sans-serif" font-size="13">scheduling interface</text>
+  <rect x="678" y="422" width="142" height="32" rx="8" fill="#1E293B" />
+  <text x="749" y="443" text-anchor="middle" fill="#67E8F9" font-family="Inter, sans-serif" font-size="12" font-weight="600">Book Appointment</text>
+</svg>

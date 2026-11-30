@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 680" fill="none">
+  <defs>
+    <linearGradient id="bg-grad" x1="0" y1="0" x2="600" y2="680" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1224" />
+      <stop offset="55%" stop-color="#0F172A" />
+      <stop offset="100%" stop-color="#090E1C" />
+    </linearGradient>
+    <radialGradient id="glow-v" cx="0.25" cy="0.2" r="0.65">
+      <stop offset="0%" stop-color="#7C3AED" stop-opacity="0.34" />
+      <stop offset="100%" stop-color="#7C3AED" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glow-c" cx="0.82" cy="0.78" r="0.6">
+      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.26" />
+      <stop offset="100%" stop-color="#06B6D4" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="ring" x1="150" y1="120" x2="450" y2="420" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8B5CF6" />
+      <stop offset="100%" stop-color="#22D3EE" />
+    </linearGradient>
+  </defs>
+
+  <rect width="600" height="680" rx="28" fill="url(#bg-grad)" />
+  <rect width="600" height="680" rx="28" fill="url(#glow-v)" />
+  <rect width="600" height="680" rx="28" fill="url(#glow-c)" />
+
+  <!-- Subtle architectural grid -->
+  <g stroke="#94A3B8" stroke-opacity="0.08" stroke-width="1">
+    <path d="M0 120H600 M0 240H600 M0 360H600 M0 480H600 M0 600H600" />
+    <path d="M120 0V680 M240 0V680 M360 0V680 M480 0V680" />
+  </g>
+
+  <!-- Central abstract portrait silhouette frame -->
+  <circle cx="300" cy="260" r="132" fill="#0B1120" stroke="url(#ring)" stroke-width="2" stroke-opacity="0.75" />
+  <circle cx="300" cy="260" r="118" fill="#111C33" />
+
+  <!-- Professional abstract avatar silhouette -->
+  <circle cx="300" cy="222" r="42" fill="#1E293B" stroke="#334155" stroke-width="2" />
+  <path d="M220 338C225 292 258 272 300 272C342 272 375 292 380 338" fill="#1E293B" stroke="#334155" stroke-width="2" />
+
+  <!-- Crisp FS monogram badge -->
+  <rect x="242" y="424" width="116" height="44" rx="22" fill="#0F172A" stroke="url(#ring)" stroke-width="1.5" />
+  <text x="300" y="452" text-anchor="middle" fill="#F1F5F9" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="20" font-weight="700" letter-spacing="3">FS</text>
+
+  <!-- Replaceable placeholder note -->
+  <text x="300" y="514" text-anchor="middle" fill="#E2E8F0" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="600">Fathima Shafrin PT</text>
+  <text x="300" y="540" text-anchor="middle" fill="#94A3B8" font-family="Inter, system-ui, sans-serif" font-size="13">Associate Software Engineer</text>
+  <rect x="172" y="568" width="256" height="34" rx="17" fill="#131D35" stroke="#1E293B" stroke-width="1" />
+  <text x="300" y="590" text-anchor="middle" fill="#38BDF8" font-family="Inter, system-ui, sans-serif" font-size="12" font-weight="500">Profile Photo Placeholder — Swap Ready</text>
+</svg>

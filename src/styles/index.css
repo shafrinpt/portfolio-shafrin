@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5.5rem;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+
+  body {
+    @apply font-sans selection:bg-violet-500/30 selection:text-violet-900 dark:selection:text-cyan-200;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply font-display tracking-tight;
+  }
+
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-cyan-500;
+  }
+}
+
+@layer utilities {
+  .surface-card {
+    @apply rounded-2xl border border-slate-200/90 bg-white/90 shadow-sm backdrop-blur-sm dark:border-slate-800/90 dark:bg-canvas-elevated/85 dark:shadow-none;
+  }
+
+  .surface-subtle {
+    @apply rounded-xl border border-slate-200/80 bg-slate-50/90 dark:border-slate-800/80 dark:bg-slate-900/60;
+  }
+
+  .text-gradient-accent {
+    @apply bg-gradient-to-r from-violet-600 via-indigo-600 to-cyan-600 bg-clip-text text-transparent dark:from-violet-400 dark:via-indigo-300 dark:to-cyan-300;
+  }
+}

@@ -1,0 +1,118 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 5683 >>
+stream
+BT /F2 19 Tf 0.040 0.070 0.140 rg 48 744 Td (FATHIMA SHAFRIN PT) Tj ET
+BT /F2 11 Tf 0.050 0.450 0.560 rg 48 724 Td (Associate Software Engineer  |  Full-Stack Developer) Tj ET
+BT /F1 9.2 Tf 0.280 0.340 0.430 rg 48 709 Td (Kerala, India  |  fathimaptsh@gmail.com  |  github.com/shafrinpt) Tj ET
+BT /F1 9.2 Tf 0.280 0.340 0.430 rg 48 696 Td (LinkedIn: linkedin.com/in/fathima-shafrin-pt-744b3523b) Tj ET
+BT /F2 10.5 Tf 0.350 0.170 0.780 rg 48 676 Td (PROFESSIONAL SUMMARY) Tj ET
+0.82 0.85 0.90 RG 0.8 w 48 669 m 564 669 l S
+BT /F1 9.5 Tf 0.180 0.230 0.320 rg 48 655 Td (Full-Stack Software Developer building scalable web applications, responsive user) Tj ET
+BT /F1 9.5 Tf 0.180 0.230 0.320 rg 48 642 Td (interfaces, secure backend systems, and integrated digital products. Real-world production) Tj ET
+BT /F1 9.5 Tf 0.180 0.230 0.320 rg 48 629 Td (experience spans healthcare, event management, hospitality, e-commerce, food delivery, and) Tj ET
+BT /F1 9.5 Tf 0.180 0.230 0.320 rg 48 616 Td (logistics platforms, contributing across frontend portals, REST APIs, mobile app workflows,) Tj ET
+BT /F1 9.5 Tf 0.180 0.230 0.320 rg 48 603 Td (payment gateways, and production maintenance.) Tj ET
+BT /F2 10.5 Tf 0.350 0.170 0.780 rg 48 584 Td (PROFESSIONAL EXPERIENCE) Tj ET
+0.82 0.85 0.90 RG 0.8 w 48 577 m 564 577 l S
+BT /F2 10 Tf 0.060 0.090 0.160 rg 48 563 Td (Lilac Infotech - Kozhikode  |  Associate Software Engineer) Tj ET
+BT /F1 9 Tf 0.350 0.410 0.510 rg 48 550 Td (January 2026 - Present) Tj ET
+BT /F1 9.5 Tf 0.180 0.230 0.320 rg 56 537 Td (- Contributing to live web and mobile applications across frontend and backend features.) Tj ET
+BT /F1 9.5 Tf 0.180 0.230 0.320 rg 56 524.5 Td (- Implementing responsive, role-based portals and developing/integrating REST APIs.) Tj ET
+BT /F1 9.5 Tf 0.180 0.230 0.320 rg 56 512.0 Td (- Integrating payment gateways and notification services while debugging production) Tj ET
+BT /F1 9.5 Tf 0.180 0.230 0.320 rg 56 499.5 Td (issues.) Tj ET
+BT /F1 9.5 Tf 0.180 0.230 0.320 rg 56 487.0 Td (- Translating client requirements into business workflows and supporting releases.) Tj ET
+BT /F2 10 Tf 0.060 0.090 0.160 rg 48 470.5 Td (ShawzTech Solution - Perinthalmanna  |  Full-Stack Developer) Tj ET
+BT /F1 9 Tf 0.350 0.410 0.510 rg 48 457.5 Td (July 2025 - January 2026) Tj ET
+BT /F1 9.5 Tf 0.180 0.230 0.320 rg 56 444.5 Td (- Developed full-stack applications using React.js, Node.js, Express.js, and MongoDB.) Tj ET
+BT /F1 9.5 Tf 0.180 0.230 0.320 rg 56 432.0 Td (- Built responsive interfaces with Tailwind CSS, form validation, and API integrations.) Tj ET
+BT /F1 9.5 Tf 0.180 0.230 0.320 rg 56 419.5 Td (- Implemented JWT authentication, password hashing, role-based access control, and) Tj ET
+BT /F1 9.5 Tf 0.180 0.230 0.320 rg 56 407.0 Td (Cloudinary.) Tj ET
+BT /F2 10 Tf 0.060 0.090 0.160 rg 48 390.5 Td (Intuisyz Technology - Kochi  |  Junior Web Developer) Tj ET
+BT /F1 9 Tf 0.350 0.410 0.510 rg 48 377.5 Td (December 2022 - July 2023) Tj ET
+BT /F1 9.5 Tf 0.180 0.230 0.320 rg 56 364.5 Td (- Developed website layouts using HTML and CSS and converted designs into responsive) Tj ET
+BT /F1 9.5 Tf 0.180 0.230 0.320 rg 56 352.0 Td (pages.) Tj ET
+BT /F1 9.5 Tf 0.180 0.230 0.320 rg 56 339.5 Td (- Worked with WordPress and wrote reusable, maintainable frontend code.) Tj ET
+BT /F2 10.5 Tf 0.350 0.170 0.780 rg 48 321.0 Td (TECHNICAL SKILLS) Tj ET
+0.82 0.85 0.90 RG 0.8 w 48 314.0 m 564 314.0 l S
+BT /F1 9.5 Tf 0.180 0.230 0.320 rg 48 300.0 Td (Frontend: React.js, Next.js, Vue.js, JavaScript ES6+, Redux Toolkit, HTML5, CSS3, Tailwind) Tj ET
+BT /F1 9.5 Tf 0.180 0.230 0.320 rg 48 287.5 Td (CSS, Responsive Web Design) Tj ET
+BT /F1 9.5 Tf 0.180 0.230 0.320 rg 48 275.0 Td (Backend: Node.js, Express.js, PHP, Laravel, REST APIs, JWT Authentication, Nodemailer,) Tj ET
+BT /F1 9.5 Tf 0.180 0.230 0.320 rg 48 262.5 Td (Mongoose) Tj ET
+BT /F1 9.5 Tf 0.180 0.230 0.320 rg 48 250.0 Td (Mobile & Databases: Flutter, Mobile API Integration, Android/iOS Workflows, MongoDB, MySQL,) Tj ET
+BT /F1 9.5 Tf 0.180 0.230 0.320 rg 48 237.5 Td (Firebase, SQL) Tj ET
+BT /F1 9.5 Tf 0.180 0.230 0.320 rg 48 225.0 Td (Integrations & Tools: Razorpay, Stripe, Agora Video Calling, Firebase Push Notifications,) Tj ET
+BT /F1 9.5 Tf 0.180 0.230 0.320 rg 48 212.5 Td (Cloudinary, OpenStreetMap, Git, GitHub, Vercel, AWS EC2, Hostinger, Postman, VS Code, Linux) Tj ET
+BT /F2 10.5 Tf 0.350 0.170 0.780 rg 48 194.0 Td (SELECTED COMPANY PROJECT CONTRIBUTIONS) Tj ET
+0.82 0.85 0.90 RG 0.8 w 48 187.0 m 564 187.0 l S
+BT /F1 9.5 Tf 0.180 0.230 0.320 rg 56 173.0 Td (- HotBook \(Software Developer\) - Multi-portal hotel booking and property management) Tj ET
+BT /F1 9.5 Tf 0.180 0.230 0.320 rg 56 160.5 Td (workflows across customer, vendor, and admin portals \(hotbook.lilacinfotech.com\).) Tj ET
+BT /F1 9.5 Tf 0.180 0.230 0.320 rg 56 148.0 Td (- Delifo \(Full-Stack Developer - Web & Mobile\) - Vue.js, PHP, MySQL, Flutter, REST APIs,) Tj ET
+BT /F1 9.5 Tf 0.180 0.230 0.320 rg 56 135.5 Td (OpenStreetMap; customer/driver apps, admin portal, fleet/delivery management, OTP) Tj ET
+BT /F1 9.5 Tf 0.180 0.230 0.320 rg 56 123.0 Td (handover \(delifo.in\).) Tj ET
+BT /F1 9.5 Tf 0.180 0.230 0.320 rg 56 110.5 Td (- Tixongo \(Full-Stack Developer\) - React.js, Tailwind CSS, Node.js, Express.js, MySQL,) Tj ET
+BT /F1 9.5 Tf 0.180 0.230 0.320 rg 56 98.0 Td (Stripe, Firebase; event management, seat selection, ticket booking, and API development) Tj ET
+BT /F1 9.5 Tf 0.180 0.230 0.320 rg 56 85.5 Td (\(tixongo.buyer.lilacinfotech.com\).) Tj ET
+BT /F1 9.5 Tf 0.180 0.230 0.320 rg 56 73.0 Td (- Clinicia \(Frontend Developer\) - React.js, Tailwind CSS, REST APIs, Agora, Razorpay,) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 2200 >>
+stream
+BT /F1 9.5 Tf 0.180 0.230 0.320 rg 56 744 Td (Stripe, Firebase; admin/clinician/patient portals and telehealth integrations) Tj ET
+BT /F1 9.5 Tf 0.180 0.230 0.320 rg 56 731.5 Td (\(clinician.lilacinfotech.com\).) Tj ET
+BT /F1 9.5 Tf 0.180 0.230 0.320 rg 56 719.0 Td (- DocApp \(Frontend Developer\) - React.js, Tailwind CSS, REST APIs, Agora, Razorpay,) Tj ET
+BT /F1 9.5 Tf 0.180 0.230 0.320 rg 56 706.5 Td (Stripe, Firebase; doctor/patient portals, appointments, video consultation, payments.) Tj ET
+BT /F2 10.5 Tf 0.350 0.170 0.780 rg 48 688.0 Td (PERSONAL PROJECTS) Tj ET
+0.82 0.85 0.90 RG 0.8 w 48 681.0 m 564 681.0 l S
+BT /F1 9.5 Tf 0.180 0.230 0.320 rg 56 667.0 Td (- Daily Task & Personal Management Application \(Independent Project\) - Personal) Tj ET
+BT /F1 9.5 Tf 0.180 0.230 0.320 rg 56 654.5 Td (productivity, daily task management, and income management web app) Tj ET
+BT /F1 9.5 Tf 0.180 0.230 0.320 rg 56 642.0 Td (\(daily-task-app-axcc.onrender.com\).) Tj ET
+BT /F1 9.5 Tf 0.180 0.230 0.320 rg 56 629.5 Td (- BlushBay - Full-stack e-commerce app with React.js, Node.js, Express.js, MongoDB,) Tj ET
+BT /F1 9.5 Tf 0.180 0.230 0.320 rg 56 617.0 Td (Tailwind CSS, Formik, Yup, Cloudinary, JWT auth, and OTP password recovery.) Tj ET
+BT /F1 9.5 Tf 0.180 0.230 0.320 rg 56 604.5 Td (- Docsure - Doctor appointment web app with registration, profile management,) Tj ET
+BT /F1 9.5 Tf 0.180 0.230 0.320 rg 56 592.0 Td (search/filtering, and booking.) Tj ET
+BT /F1 9.5 Tf 0.180 0.230 0.320 rg 56 579.5 Td (- Dinedash & Food Menu Application - Responsive React/Tailwind food ordering flow and) Tj ET
+BT /F1 9.5 Tf 0.180 0.230 0.320 rg 56 567.0 Td (Vanilla JS DOM/LocalStorage menu app.) Tj ET
+BT /F2 10.5 Tf 0.350 0.170 0.780 rg 48 548.5 Td (EDUCATION, CERTIFICATION & LANGUAGES) Tj ET
+0.82 0.85 0.90 RG 0.8 w 48 541.5 m 564 541.5 l S
+BT /F2 9.5 Tf 0.060 0.090 0.160 rg 48 527.5 Td (Bachelor of Computer Science - University of Calicut \(July 2016 - March 2019\)) Tj ET
+BT /F2 9.5 Tf 0.060 0.090 0.160 rg 48 514.5 Td (Java Full Stack Developer Certification - UpGrad Campus \(April 2023\)) Tj ET
+BT /F1 9.5 Tf 0.180 0.230 0.320 rg 48 501.5 Td (Languages: English, Malayalam, Hindi, Tamil) Tj ET
+endstream
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000127 00000 n 
+0000000197 00000 n 
+0000000272 00000 n 
+0000000408 00000 n 
+0000006143 00000 n 
+0000006279 00000 n 
+trailer
+<< /Size 9 /Root 1 0 R >>
+startxref
+8531
+%%EOF
